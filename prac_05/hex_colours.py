@@ -1,7 +1,6 @@
 """
 CP1404/CP5632 Practical
-State names in a dictionary
-File needs reformatting
+Hex codes in a dictionary
 """
 
 NAME_TO_CODE = {"aqua": "#00ffff", "blond": "#faf0be", "bole": "#7944be", "apricot": "#fbceb1",

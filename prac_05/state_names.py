@@ -1,7 +1,6 @@
 """
 CP1404/CP5632 Practical
 State names in a dictionary
-File needs reformatting
 """
 
 CODE_TO_NAME = {"QLD": "Queensland", "NSW": "New South Wales", "NT": "Northern Territory", "WA": "Western Australia",
@@ -15,11 +14,11 @@ while state_code != "":
         print(state_code, "is", CODE_TO_NAME[state_code])
     else:
         print("Invalid short state")
-    state_code = input("Enter short state: ")
+    state_code = input("Enter short state: ").upper()
 
 # part 2
 for key, value in CODE_TO_NAME.items():
-    print(f"{key} is {value}")
+    print(key, "is", value)
 
 # part 3
 state_code = input("Enter short state: ").upper()

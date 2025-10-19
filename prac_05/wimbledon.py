@@ -10,11 +10,12 @@ FILENAME = "wimbledon.csv"
 
 
 def main():
-    """Print wimbledon champions, their respective number of wins, and their country without repetition."""
+    """Print wimbledon champions, how many times they have won,
+    and the countries of the champions in alphabetical order."""
     name_to_wins = {}
     countries = set()
     with open(FILENAME, "r", encoding="utf-8-sig") as in_file:
-        file_contents = read_csv_file(in_file)
+        file_contents = return_csv_file(in_file)
         next(file_contents)
         for row in file_contents:
             countries.add(row[1])
@@ -24,23 +25,23 @@ def main():
                 name_to_wins.update({row[2]: 1})
     print_wimbledon_champions(name_to_wins)
     print()
-    print_sorted_countries(countries)
+    print_countries(countries)
 
 
-def read_csv_file(in_file):
-    """Read the contents of .csv file."""
+def return_csv_file(in_file):
+    """Return the contents of .csv file."""
     return csv.reader(in_file)
 
 
 def print_wimbledon_champions(name_to_wins):
-    """Print the wimbledon champions and respective number of wins."""
+    """Print the champions and respective number of wins."""
     print("Wimbledon Champions:")
     for key, value in name_to_wins.items():
         print(key, value)
 
 
-def print_sorted_countries(countries):
-    """Print the countries each wimbledon champion is from."""
+def print_countries(countries):
+    """Print the country each champion is from in alphabetical order."""
     print(f"These {len(countries)} countries have won Wimbledon:")
     print(", ".join(sorted(countries)))
 
