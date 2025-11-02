@@ -1,6 +1,3 @@
-"""CP1404/CP5632 Practical - Car class example."""
-
-
 class Car:
     """Represent a Car object."""
 
@@ -14,6 +11,7 @@ class Car:
         self.name = name
 
     def __str__(self):
+        """Return string containing data."""
         return f"{self.name}, fuel={self.fuel}, odometer={self._odometer}"
 
     def add_fuel(self, amount):
